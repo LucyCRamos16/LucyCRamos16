@@ -1,7 +1,5 @@
 <!-- GIF HEADER -->
 
-<img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/banner-header.gif">
-
 
 <h1 align="center"><b>Hi , I'm Lucy Ramos👋</b><img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35"></h1>
 <!--  -->
